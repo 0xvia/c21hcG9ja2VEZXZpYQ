@@ -12,45 +12,43 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Devia =====
-[1]Devia       |16:49:00 | 07-12-2026| login OK @deviayrm | score=4220 rank=1412
-[1]Devia       |16:49:00 | 07-12-2026| serverTime=2026-12-07T16:49:00.000Z local=2026-12-07T16:49:00.722Z
+[1]Devia       |16:29:05 | 08-12-2026| login OK @deviayrm | score=4290 rank=1356
+[1]Devia       |16:29:05 | 08-12-2026| serverTime=2026-12-08T16:29:05.000Z local=2026-12-08T16:29:05.709Z
 --> [1]Devia menjalankan: Claim Daily
-[1]Devia       |16:49:02 | 07-12-2026| daily: OK +10 poin score=4230
---> [1]Devia menjalankan: Auto All Tasks (6 pending)
-[1]Devia       |16:49:03 | 07-12-2026| [1/6] 505110c6 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"505110c6-5bfe-4421-9134-66fbb91e2eb3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212987730392898 | proof=https://x.com/deviayrm/status/2129981064543182362
-[1]Devia       |16:49:03 | 07-12-2026| delay 10s...
-[1]Devia       |16:49:15 | 07-12-2026| [2/6] 6a967d73 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"505110c6-5bfe-4421-9134-66fbb91e2eb3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212987730392898 | proof=https://x.com/deviayrm/status/2129981083197537616
-[1]Devia       |16:49:15 | 07-12-2026| delay 10s...
-[1]Devia       |16:49:26 | 07-12-2026| [3/6] 2c9d022a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"505110c6-5bfe-4421-9134-66fbb91e2eb3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212987730392898 | proof=https://x.com/deviayrm/status/2129981082194076209
-[1]Devia       |16:49:26 | 07-12-2026| delay 10s...
-[1]Devia       |16:49:38 | 07-12-2026| [4/6] 55982424 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"505110c6-5bfe-4421-9134-66fbb91e2eb3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212987730392898 | proof=https://x.com/deviayrm/status/2129981130311833539
-[1]Devia       |16:49:38 | 07-12-2026| delay 10s...
-[1]Devia       |16:49:50 | 07-12-2026| [5/6] 233dd528 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"505110c6-5bfe-4421-9134-66fbb91e2eb3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212987730392898 | proof=https://x.com/deviayrm/status/2129981280909378697
-[1]Devia       |16:49:50 | 07-12-2026| delay 10s...
-[1]Devia       |16:50:02 | 07-12-2026| [6/6] 287ba7b3 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"505110c6-5bfe-4421-9134-66fbb91e2eb3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212987730392898 | proof=https://x.com/deviayrm/status/2129981165438771260
-[1]Devia       |16:50:02 | 07-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Devia       |16:50:03 | 07-12-2026| [1/1] 505110c6 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"505110c6-5bfe-4421-9134-66fbb91e2eb3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2129877303928987 | proof=https://x.com/deviayrm/status/2129981162190563642
+[1]Devia       |16:29:06 | 08-12-2026| daily: OK +10 poin score=4300
+--> [1]Devia menjalankan: Auto All Tasks (5 pending)
+[1]Devia       |16:29:07 | 08-12-2026| [1/5] 0c20213b (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0c20213b-9ee1-4052-93fe-aea31d1a5614","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213031769882771 | proof=https://x.com/deviayrm/status/2130338552196140744
+[1]Devia       |16:29:07 | 08-12-2026| delay 10s...
+[1]Devia       |16:29:19 | 08-12-2026| [2/5] 4da3b9f8 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0c20213b-9ee1-4052-93fe-aea31d1a5614","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213031769882771 | proof=https://x.com/deviayrm/status/2130338560654916517
+[1]Devia       |16:29:19 | 08-12-2026| delay 10s...
+[1]Devia       |16:29:30 | 08-12-2026| [3/5] 504d851f (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0c20213b-9ee1-4052-93fe-aea31d1a5614","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213031769882771 | proof=https://x.com/deviayrm/status/2130338423981533182
+[1]Devia       |16:29:30 | 08-12-2026| delay 10s...
+[1]Devia       |16:29:41 | 08-12-2026| [4/5] fbadb2a5 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0c20213b-9ee1-4052-93fe-aea31d1a5614","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213031769882771 | proof=https://x.com/deviayrm/status/2130338587865912432
+[1]Devia       |16:29:41 | 08-12-2026| delay 10s...
+[1]Devia       |16:29:55 | 08-12-2026| [5/5] bdc9dfa9 (reply) verify GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"} | proof=https://x.com/deviayrm/status/2130338471104281542
+[1]Devia       |16:29:55 | 08-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Devia       |16:29:56 | 08-12-2026| [1/1] 0c20213b (reply) verify GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"} | proof=https://x.com/deviayrm/status/2130338528740026995
 --> [1]Devia menjalankan: Watch Anime
-[1]Devia       |16:50:04 | 07-12-2026| watch: semua video sudah completed
+[1]Devia       |16:29:57 | 08-12-2026| watch ERROR: watch-progress http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
 --> [1]Devia menjalankan: Read Article
-[1]Devia       |16:50:05 | 07-12-2026| news: 38/38 artikel selesai dibaca
-[1]Devia       |16:50:06 | 07-12-2026| mint eligibility: {"userId":"1778969963254214656","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@deviayrm","status":"submitted","revision":"3d5b4d0b-1989-4406-a9f7-e1701475db6a"
-[1]Devia       |16:50:06 | 07-12-2026| news: semua artikel sudah dibaca
+[1]Devia       |16:29:58 | 08-12-2026| news: 38/38 artikel selesai dibaca
+[1]Devia       |16:29:58 | 08-12-2026| mint eligibility: {"userId":"1778969963254214656","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@deviayrm","status":"submitted","revision":"3d5b4d0b-1989-4406-a9f7-e1701475db6a"
+[1]Devia       |16:29:58 | 08-12-2026| news: semua artikel sudah dibaca
 --> [1]Devia menjalankan: Quiz Anime
 --> [1]Devia menjalankan: Music Missions (realtime, bisa lama!)
-[1]Devia       |16:50:07 | 07-12-2026| music: kedua misi sudah tercapai, stop
-[1]Devia       |16:50:08 | 07-12-2026| mission music-listens-10: sudah diklaim
-[1]Devia       |16:50:08 | 07-12-2026| mission music-minutes-30: sudah diklaim
-[1]Devia       |16:50:08 | 07-12-2026| mission anime-completed-3: sudah diklaim
+[1]Devia       |16:29:59 | 08-12-2026| music: kedua misi sudah tercapai, stop
+[1]Devia       |16:29:59 | 08-12-2026| mission music-listens-10: sudah diklaim
+[1]Devia       |16:29:59 | 08-12-2026| mission music-minutes-30: sudah diklaim
+[1]Devia       |16:29:59 | 08-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Devia menjalankan: Claim Missions
-[1]Devia       |16:50:08 | 07-12-2026| mission music-listens-10: sudah diklaim
-[1]Devia       |16:50:08 | 07-12-2026| mission music-minutes-30: sudah diklaim
-[1]Devia       |16:50:08 | 07-12-2026| mission anime-completed-3: sudah diklaim
+[1]Devia       |16:29:59 | 08-12-2026| mission music-listens-10: sudah diklaim
+[1]Devia       |16:29:59 | 08-12-2026| mission music-minutes-30: sudah diklaim
+[1]Devia       |16:29:59 | 08-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Devia menjalankan: Check Eligibility
 
 --- eligibility [1]Devia ---
-  @deviayrm | score=4220 rank=1412
-  tasks    [#########-----------] 5/11
+  @deviayrm | score=4290 rank=1356
+  tasks    [##########----------] 5/10
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -61,17 +59,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Devia menjalankan: Read Manga
-[1]Devia       |16:50:10 | 07-12-2026| manga: 0/13 chapter belum completed
+[1]Devia       |16:30:01 | 08-12-2026| manga: 0/13 chapter belum completed
 --> [1]Devia menjalankan: Get Gift
-[1]Devia       |16:50:12 | 07-12-2026| gift: 3/12 belum diterima
-[1]Devia       |16:50:13 | 07-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Devia       |16:50:15 | 07-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Devia       |16:50:18 | 07-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Devia       |16:30:02 | 08-12-2026| gift: 3/12 belum diterima
+[1]Devia       |16:30:03 | 08-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Devia       |16:30:05 | 08-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Devia       |16:30:07 | 08-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Devia menjalankan: Setup Profile
-[1]Devia       |16:50:20 | 07-12-2026| profile: bio="https://x.com/deviayrm" fav=kagura rewardAt=1791688662
-[1]Devia       |16:50:20 | 07-12-2026| profile: bonus sudah diklaim, skip
+[1]Devia       |16:30:10 | 08-12-2026| profile: bio="https://x.com/deviayrm" fav=kagura rewardAt=1791688662
+[1]Devia       |16:30:10 | 08-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Devia menjalankan: Bind Wallet
-[1]Devia       |16:50:21 | 07-12-2026| wallet: sudah terikat 2dCm7rdAFS... (solana)
+[1]Devia       |16:30:10 | 08-12-2026| wallet: sudah terikat 2dCm7rdAFS... (solana)
 
 == RINGKASAN ==
-- Devia: daily=claimed | tasks OK 7/7 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Devia: daily=claimed | tasks OK 4/6 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
